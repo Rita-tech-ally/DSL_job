@@ -47,7 +47,7 @@ pipelineJob('Linux-Pipeline') {
             scm {
                 git {
                     remote {
-                        url('https://github.com/YOUR-USERNAME/YOUR-REPO.git')
+                        url('https://github.com/Rita-tech-ally/DSL_job.git')
                         credentials('github-token')
                     }
                     branch('*/main')
